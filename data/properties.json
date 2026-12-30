@@ -674,5 +674,101 @@
     "status": "available",
     "facebookUrl": "https://www.facebook.com/share/r/1Dmh3CGguZ/",
     "createdAt": "2026-12-30"
+  },
+    {
+    "id": "GOODPLOT-011",
+    "mapUrl": "https://maps.app.goo.gl/4xtq6JU8d8YxULhC7",
+    "title": "ขายด่วนๆ ที่ดินแบ่งขาย ไร่ละ 650,000 บาท ที่ดินทำเลดี ใกล้ อบต.ประทาย จ.นครราชสีมา",
+    "province": "นครราชสีมา",
+    "district": "ประทาย",
+    "subdistrict": "ประทาย",
+    "pricePerRai": 650000,
+    "priceIsTotal": false,
+    "areaRai": 12,
+    "areaNgan": 0,
+    "areaSquareWa": 0,
+    "features": [
+      "เอกสารสิทธิ์โฉนดครุฑแดง",
+      "สาธารณูปโภค: พร้อม",
+      "หมาะลงทุน ทำสวน ฟาร์ม หรือรีสอร์ท ที่พักอาศัย โครงการจัดสรร ตลาด"
+    ],
+    "description": "ขายด่วน! ที่ดินแบ่งขาย ไร่ละ 650,000 บาทแบ่งขายแปลงละ 1 ไร่ ที่ดินทำเลดี ใกล้ อบต.ประทาย จ.นครราชสีมา",
+    "media": [
+      {
+        "type": "facebook",
+        "src": "https://www.facebook.com/reel/26890615817198614"
+      },
+      {
+        "type": "image",
+        "src": "images/properties/IMG_5572.JPG"
+      },
+      {
+        "type": "image",
+      "src": "images/properties/IMG_5573.JPG"
+      },
+      {
+        "type": "image",
+      "src": "images/properties/IMG_5574.JPG"
+      },
+      {
+        "type": "image",
+      "src": "images/properties/IMG_5575.JPG"
+      },
+      {
+        "type": "image",
+      "src": "images/properties/IMG_5576.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5577.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5577.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5578.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5579.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5580.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5581.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5582.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5583.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5584.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5585.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5586.JPG"
+      },
+      {
+      "type": "image",
+      "src": "images/properties/IMG_5587.JPG"
+      }
+    ],
+    "status": "available",
+    "facebookUrl": "https://www.facebook.com/share/r/1AKjAuAViY/",
+    "createdAt": "2026-12-30"
   }
 ]
