@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d2b">
+  <meta name="description" content="GoodPlot รวมประกาศขายที่ดินคุณภาพ ทำเลดี ราคาคุ้มค่า">
+  <title>GoodPlot — ค้นหาที่ดินที่ใช่</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=ratio916">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="GoodPlot หน้าแรก">
+      <img class="brand-logo" src="images/branding/goodplot-profile.jpg" alt="GoodPlot logo">
+      <span><b>GOODPLOT</b><small>REAL ESTATE</small></span>
+    </a>
+    <nav class="main-nav">
+      <a class="active" href="#home">หน้าแรก</a>
+      <a href="#listings">ประกาศที่ดิน</a>
+      <a href="#about">เกี่ยวกับเรา</a>
+    </nav>
+    <a class="header-contact" href="https://line.me/R/ti/p/~jiralux1234" target="_blank" rel="noopener">ติดต่อเรา <span>↗</span></a>
+    <button class="menu-toggle" aria-label="เปิดเมนู" id="menuToggle">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span></span> GOODPLOT REAL ESTATE</div>
+        <h1>พื้นที่ดี ๆ<br><em>เริ่มต้นที่ GoodPlot</em></h1>
+        <p>ค้นหาที่ดินทำเลน่าสนใจ วิวธรรมชาติ<br class="mobile-break"> พร้อมข้อมูลและช่องทางติดต่อที่ชัดเจน</p>
+        <a class="hero-cta" href="#listings">ค้นหาที่ดิน <span>→</span></a>
+      </div>
+      <div class="hero-note"><span>GOOD LAND. GOOD LIFE.</span><b>พื้นที่ดี ๆ เริ่มต้นที่นี่</b></div>
+    </section>
+
+    <section class="search-wrap" aria-label="ค้นหาประกาศ">
+      <div class="search-intro"><span class="search-icon">⌕</span><div><b>ค้นหาที่ดินในฝัน</b><small>เลือกทำเลที่คุณสนใจได้เลย</small></div></div>
+      <label>จังหวัด<select id="provinceFilter"><option value="">ทุกจังหวัด</option></select></label>
+      <label>ค้นหาทำเล<input id="keyword" type="search" placeholder="เช่น มวกเหล็ก, วิวเขา"></label>
+      <button id="searchBtn" class="search-button">ค้นหาประกาศ <span>→</span></button>
+    </section>
+
+    <section class="section listings-section" id="listings">
+      <div class="section-heading">
+        <div><div class="eyebrow dark"><span></span> PROPERTY COLLECTION</div><h2>ที่ดินแนะนำ <em>สำหรับคุณ</em></h2><p>คัดสรรทำเลน่าสนใจ พร้อมรายละเอียดที่ช่วยให้ตัดสินใจง่ายขึ้น</p></div>
+        <div class="listing-count" id="listingCount">กำลังโหลดประกาศ...</div>
+      </div>
+      <div class="toolbar">
+        <div class="chips"><button class="chip active" data-status="all">ทั้งหมด</button><button class="chip" data-status="available">พร้อมขาย</button><button class="chip" data-status="reserved">จองแล้ว</button></div>
+        <select id="sortSelect" aria-label="เรียงประกาศ"><option value="newest">ประกาศล่าสุด</option><option value="priceAsc">ราคา: ต่ำไปสูง</option><option value="priceDesc">ราคา: สูงไปต่ำ</option></select>
+      </div>
+      <div class="property-grid" id="propertyGrid"><div class="loading">กำลังโหลดประกาศที่ดิน...</div></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>ยังไม่พบประกาศที่ตรงกับการค้นหา</h3><p>ลองเปลี่ยนคำค้นหาหรือตัวกรองดูนะคะ</p><button id="clearFilters">ล้างตัวกรอง</button></div>
+    </section>
+
+    <section class="promise" id="about">
+      <div class="promise-photo"><img src="images/branding/bg-cover.png" alt="วิวที่ดินและภูเขาในมวกเหล็ก"></div>
+      <div class="promise-copy"><div class="eyebrow"><span></span> WHY GOODPLOT</div><h2>พื้นที่ดี ๆ<br>เพื่อ <em>ชีวิตที่ลงตัว</em></h2><p>เราอยากให้การค้นหาที่ดินเป็นเรื่องง่าย ด้วยข้อมูลที่ชัดเจน ทำเลที่น่าสนใจ และช่องทางติดต่อที่สะดวก</p><div class="promise-points"><div><b>01</b><span>คัดเลือกทำเลน่าสนใจ</span></div><div><b>02</b><span>แสดงข้อมูลชัดเจน</span></div><div><b>03</b><span>ติดต่อสอบถามได้โดยตรง</span></div></div></div>
+    </section>
+    <section class="contact-band"><div><div class="eyebrow"><span></span> LET'S FIND YOUR LAND</div><h2>มีที่ดินที่สนใจอยู่ในใจแล้วหรือยัง?</h2><p>สอบถามรายละเอียดหรือนัดชมที่ดินกับทีมงาน GoodPlot ได้เลย</p></div><div class="contact-actions"><a href="tel:0641638964">โทรหาเรา <span>↗</span></a><a href="https://line.me/R/ti/p/~jiralux1234" target="_blank" rel="noopener">LINE: jiralux1234 <span>↗</span></a></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><img class="brand-logo" src="images/branding/goodplot-profile.jpg" alt="GoodPlot logo"><span><b>GOODPLOT</b><small>REAL ESTATE</small></span></a><p>รวมที่ดินคุณภาพ ทำเลดี ราคาคุ้มค่า</p><small>© 2026 GoodPlot. All rights reserved.</small></footer>
+  <div class="detail-modal" id="detailModal" aria-modal="true" role="dialog"></div><script src="js/phone-copy.js?v=modal3"></script><script src="js/property-format.js?v=fb1"></script><script src="js/app.js?v=fb1"></script>
+</body>
+</html>

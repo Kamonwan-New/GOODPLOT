@@ -1,0 +1,33 @@
+{
+  "id": "GOODPLOT-004",
+  "title": "ชื่อประกาศที่ดิน",
+  "province": "จังหวัด",
+  "district": "อำเภอ",
+  "subdistrict": "ตำบล",
+  "pricePerRai": 150000,
+  "areaRai": 5,
+  "areaNgan": 0,
+  "areaSquareWa": 0,
+  "features": [
+    "จุดเด่นข้อ 1",
+    "จุดเด่นข้อ 2",
+    "จุดเด่นข้อ 3"
+  ],
+  "description": "เขียนรายละเอียดที่ดิน ทำเล และข้อมูลสำคัญที่ต้องการให้ลูกค้าทราบ",
+  "images": [
+    "images/properties/ชื่อรูปภาพ.jpg"
+  ],
+  "status": "available",
+  "facebookUrl": "https://www.facebook.com/ลิงก์โพสต์ต้นฉบับ",
+  "createdAt": "2026-12-30",
+  "media": [
+    {
+      "type": "image",
+      "src": "images/properties/ชื่อรูปภาพ-1.jpg"
+    },
+    {
+      "type": "video",
+      "src": "videos/ชื่อวิดีโอ.mp4"
+    }
+  ]
+}
